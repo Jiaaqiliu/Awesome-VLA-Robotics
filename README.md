@@ -121,6 +121,8 @@ Focuses on tasks involving interaction with objects, ranging from simple pick-an
 
 - [2026] **Recursive Harness Distillation across Agents for Robot Manipulation** [[paper](https://arxiv.org/abs/2609.33378)] [[project](https://seungyeon.me/RHD/)] *(Seoul National University, KAIST)*
 
+- [2026] **StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing** [[paper](https://arxiv.org/abs/2604.05014)] [[project](https://starvla.github.io/)] [[code](https://github.com/starVLA/starVLA)]
+
 - [2026] **Observing and Controlling Features in Vision-Language-Action Models** [[paper](https://arxiv.org/abs/2603.05487)] *(Stanford, Marco Pavone)*
 
 - [2026] **Pretrained Vision-Language-Action Models are Surprisingly Resistant to Forgetting in Continual Learning** [[paper](https://arxiv.org/abs/2603.03818)] *(UT Austin, Yuke Zhu)*
