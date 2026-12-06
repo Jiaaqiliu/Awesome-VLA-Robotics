@@ -802,6 +802,10 @@ Physics-based simulators used to train agents, generate synthetic data, and eval
 
     <details><summary>Details</summary>Open-source Python physics engine for robot learning, built on MuJoCo Warp and Newton. Simulates rigid robots, cloth, soft bodies, sand and liquids, with many parallel worlds on a GPU or CPU, Gymnasium vector environments, and an MCP server for AI coding agents.   </details>
 
+- **Elastra** [[arXiv](https://arxiv.org/abs/2611.15112)] [[Code](https://github.com/WhymustIhaveaname/elastra)] - MIT.
+
+    <details><summary>Details</summary>MuJoCo simulation framework for elastic surfaces that sink and rebound under load, such as mattresses and trampolines. Validated against real mattress load curves. Includes examples of training robots on elastic surfaces (e.g., Unitree G1 stand-up).   </details>
+
 ### 4.4 Evaluation Benchmarks
 
 Standardized suites of environments and tasks used to evaluate and compare the performance of VLA models and other robot learning algorithms.
