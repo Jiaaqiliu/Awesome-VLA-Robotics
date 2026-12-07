@@ -906,6 +906,7 @@ Standardized suites of environments and tasks used to evaluate and compare the p
     * https://github.com/RayYoh/Awesome-Robot-Learning
     * https://github.com/jonzamora/awesome-robot-learning-envs
     * https://github.com/JadeCong/Awesome-Robot-Learning
+    * https://github.com/zbrteamo/awesome-unitree-sdk2-ros2
 * Awesome-Vision-Language-Models:
     * https://github.com/jingyi0000/VLM_survey
 
