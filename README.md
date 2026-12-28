@@ -915,6 +915,7 @@ Standardized suites of environments and tasks used to evaluate and compare the p
     * https://github.com/haoranD/Awesome-Embodied-AI
     * https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent
     * https://github.com/ztxtech/awesome-rua-paper
+    * https://github.com/Premchand006/awesome-physical-ai
 * Awesome-Robot-Learning:
     * https://github.com/RayYoh/Awesome-Robot-Learning
     * https://github.com/jonzamora/awesome-robot-learning-envs
