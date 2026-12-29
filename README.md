@@ -718,6 +718,10 @@ This section lists key resources for training and evaluating VLA models. Large-s
 
 Large-scale datasets of robot interaction trajectories, often with accompanying language instructions and visual observations. Crucial for training general-purpose policies via imitation learning.
 
+- **[2026] Skilled Work Stereo** [[Project](https://huggingface.co/datasets/augmentdata/skilled-work-stereo)] - Augment Data.
+
+    <details><summary>Details</summary>Human video for robot learning: 1.7 hours in 39 episodes of skilled workshop work across 12 trades, recorded from the head with two calibrated cameras and an IMU. LeRobot v3 format, with a task description for each episode. </details>
+
 - **[2026] HortiMulti: A Multi-Sensor Dataset for Localisation and Mapping in Horticultural Polytunnels** [[paper](https://arxiv.org/abs/2603.20150)]
 
 - **Open X-Embodiment (OpenX)** [[Project](https://robotics-transformer-x.github.io/)] - Open X-Embodiment Collaboration. 
