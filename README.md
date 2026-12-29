@@ -117,6 +117,8 @@ This section is the heart of the resource, listing specific VLA models and influ
 Focuses on tasks involving interaction with objects, ranging from simple pick-and-place to complex, dexterous, long-horizon activities. This is a major application area for VLA research.
 ##### 2026
 
+- [2026] **Improving Generalist Policies via Contrastive Flow at Test-Time (ContrastFlow)** [[paper](https://arxiv.org/abs/2612.27445)] [[project](https://contrastflow.github.io/)] [[code](https://github.com/dwipddalal/ContrastFlow)] *(University of Illinois Urbana-Champaign, Apple, University of California, Irvine)*
+
 - [2026] **Spotter: Let the Embodied Model Lead, and the VLM Reflect for It** [[paper](https://arxiv.org/abs/2609.36808)] [[project](https://zqc3117.github.io/Spotter/)] [[code](https://github.com/zqc3117/Spotter)]
 
 - [2026] **Recursive Harness Distillation across Agents for Robot Manipulation** [[paper](https://arxiv.org/abs/2609.33378)] [[project](https://seungyeon.me/RHD/)] *(Seoul National University, KAIST)*
@@ -596,6 +598,7 @@ Good at capturing multi-modality and continuous spaces. Applications:
     - FASTER [[paper](https://arxiv.org/abs/2603.19199)] [[project](https://innovator-zero.github.io/FASTER)]
     - GeCO [[paper](https://arxiv.org/abs/2603.17834)] [[project](https://hrh6666.github.io/GeCO/)]
     - ProbeFlow [[paper](https://arxiv.org/abs/2603.17850)]
+    - ContrastFlow [[paper](https://arxiv.org/abs/2612.27445)] [[project](https://contrastflow.github.io/)] [[code](https://github.com/dwipddalal/ContrastFlow)]
 
 - **Action Chunking:** Predicting multiple future actions in a single step, for efficiency and temporal consistency. Increases action dimensionality and inference time when using AR decoding.
 Applications:
