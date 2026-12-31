@@ -780,6 +780,10 @@ Physics-based simulators used to train agents, generate synthetic data, and eval
 
     <details><summary>Details</summary>Popular physics engine widely used for robot simulation and RL benchmarks (dm\_control, robosuite, Meta-World, RoboHive).   </details>
 
+- **BotsTest AI Lab** [[Project](https://ai.botstest.com/)] - Zero-install browser robotics simulation workbench (MuJoCo 4.2.0 WASM & Rapier3D).
+
+    <details><summary>Details</summary>Interactive browser-based simulation workbench running MuJoCo 4.2.0 WASM and Rapier3D across 74 official MuJoCo Menagerie robots (arms, humanoids, quadrupeds, dexterous hands, mobile manipulators, drones), 3-tier physics-verified tasks (Easy/Medium/Hard), classical control labs, and VLA policy benchmarks with no local installation.</details>
+
 - **PyBullet** [[Project](https://pybullet.org/).]
 
     <details><summary>Details</summary>Open-source physics engine, used for CALVIN and other benchmarks (panda-gym).   </details>
